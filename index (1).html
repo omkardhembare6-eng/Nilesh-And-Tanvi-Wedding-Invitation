@@ -4,6 +4,13 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#0b5d4b">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Nilesh & Tanvi">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icons/icon-192.png">
     <title>विवाह निमंत्रण – निलेश आणि तन्वी</title>
     <meta name="claude:search"
         content="Marathi digital wedding invitation for Nilesh Chavan and Tanvi Balip, 19 December 2026 at Shantai Lawns, Phaltan. Mobile page with an opening jewel box, scroll-reveal save the date, festivity cards, photo carousel, map and music. Ivory marble, emerald and gold Mughal style.">
@@ -1243,6 +1250,139 @@
             transition: opacity .4s;
             pointer-events: none
         }
+
+        /* Mobile and tablet responsive adjustments */
+        html {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: clip;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: clip;
+        }
+
+        img, iframe, video, svg {
+            max-width: 100%;
+        }
+
+        button, a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        @media screen and (max-width: 600px) {
+            section {
+                width: 100%;
+                padding-left: 14px;
+                padding-right: 14px;
+            }
+
+            .p1 {
+                min-height: 100vh;
+                min-height: 100svh;
+                padding: 52px 10px 12px;
+            }
+
+            .ar {
+                padding: 64px 18px 24px;
+            }
+
+            .sc {
+                width: min(90%, 340px);
+                max-width: 100%;
+            }
+
+            .fc2, .oc {
+                width: 100%;
+                max-width: 430px;
+            }
+
+            .it {
+                left: 12%;
+                width: 76%;
+            }
+
+            .mp {
+                width: 100%;
+                max-width: 430px;
+            }
+
+            .mp iframe {
+                width: 100%;
+                height: clamp(240px, 70vw, 320px);
+            }
+
+            .gc {
+                width: 100%;
+                max-width: 360px;
+            }
+
+            .nx {
+                gap: 16px;
+            }
+
+            .nx button {
+                width: 46px;
+                height: 46px;
+                min-width: 44px;
+                min-height: 44px;
+            }
+
+            #mu {
+                right: 12px;
+                bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+            }
+        }
+
+        @media screen and (max-width: 380px) {
+            section {
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+
+            h2 {
+                font-size: clamp(22px, 6vw, 27px);
+            }
+
+            .ar {
+                padding-left: 12px;
+                padding-right: 12px;
+            }
+
+            .nm {
+                font-size: clamp(23px, 7vw, 29px);
+            }
+
+            .cb {
+                padding: 9px 9px;
+                font-size: 12.5px;
+            }
+
+            .cb h3 {
+                font-size: 22px;
+            }
+        }
+
+        @media screen and (max-height: 700px) and (max-width: 600px) {
+            .ar {
+                padding-top: 48px;
+                padding-bottom: 16px;
+                gap: 0;
+            }
+
+            .md {
+                width: 44px;
+                height: 44px;
+            }
+
+            .iv {
+                margin-top: 5px;
+            }
+        }
+
     </style>
 </head>
 
@@ -1553,6 +1693,16 @@
             $('#bx').addEventListener('click', go);
         })();
     </script>
-</body>
+
+    <script>
+        // Register the service worker so the invitation can be installed as a PWA.
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("/service-worker.js")
+                    .catch(error => console.error("Service worker registration failed:", error));
+            });
+        }
+    </script>
+\n</body>
 
 </html>
