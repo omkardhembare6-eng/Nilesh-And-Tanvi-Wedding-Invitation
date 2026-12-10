@@ -11,6 +11,101 @@
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&family=Mukta:wght@400;600&family=Tiro+Devanagari+Marathi&family=Yatra+One&display=swap"
         rel="stylesheet">
     <style>
+        /* MOBILE RESPONSIVE FIX */
+        @media (max-width: 600px) {
+
+            html,
+            body {
+                width: 100%;
+                overflow-x: hidden;
+            }
+
+            section {
+                padding: 54px 12px 34px;
+            }
+
+            .p1 {
+                min-height: 100svh;
+                height: auto;
+                padding: 48px 10px 14px;
+            }
+
+            .ar {
+                min-height: calc(100svh - 62px);
+                height: auto;
+                padding: 54px 14px 24px;
+            }
+
+            .sc {
+                width: min(92vw, 340px);
+                height: clamp(380px, 112vw, 420px);
+            }
+
+            .car {
+                width: 100%;
+                max-width: 430px;
+            }
+
+            .it {
+                left: 11%;
+                width: 78%;
+            }
+
+            .fc2 {
+                height: clamp(390px, 112vw, 440px);
+            }
+
+            .oc {
+                height: clamp(340px, 100vw, 410px);
+            }
+
+            .gc {
+                width: 100%;
+                max-width: 360px;
+                padding: 36px 18px;
+            }
+
+            .mp {
+                width: 100%;
+                max-width: 430px;
+            }
+
+            .mp iframe {
+                height: clamp(230px, 72vw, 300px);
+            }
+
+            .nm {
+                font-size: clamp(23px, 7vw, 30px);
+            }
+
+            .cb {
+                padding: 10px 11px;
+                font-size: 13px;
+            }
+
+            #mu {
+                width: 40px;
+                height: 40px;
+                right: 10px;
+                bottom: 10px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .sc {
+                width: 94vw;
+            }
+
+            .cb {
+                font-size: 12px;
+            }
+
+            .gc {
+                padding: 32px 14px;
+            }
+        }
+
+
         :root {
             --e: #0b5d4b;
             --g: #b8892f;
